@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>aicrew, inc. ｜ 生成AIで、創造の速度を変える。</title>
+<meta name="description" content="aicrew株式会社は、生成AIの実務活用を“研修”と“制作”の両輪で支援するクリエイティブカンパニー。AI動画制作研修をはじめ、営業・バックオフィスの業務変革を伴走します。">
+<meta name="theme-color" content="#0b0b0f">
+
+<!-- OGP -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="aicrew, inc. ｜ 生成AIで、創造の速度を変える。">
+<meta property="og:description" content="生成AIの実務活用を“研修”と“制作”の両輪で支援するクリエイティブカンパニー。">
+<meta property="og:site_name" content="aicrew, inc.">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0b0f'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='16' font-weight='700' fill='%23f5f3ee' text-anchor='middle'%3Ea%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<!-- film grain / noise overlay -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- progress bar -->
+<div class="scroll-progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<!-- ===== Header ===== -->
+<header class="site-header" id="header">
+  <a href="#top" class="brand" aria-label="aicrew ホーム">
+    <span class="brand-mark" aria-hidden="true"></span>
+    <span class="brand-name">aicrew<span class="brand-dot">.</span></span>
+  </a>
+  <nav class="nav" aria-label="メインナビゲーション">
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#training">Training</a>
+    <a href="#works">Works</a>
+    <a href="#company">Company</a>
+  </nav>
+  <a href="#contact" class="nav-cta">お問い合わせ<span aria-hidden="true">→</span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="メニューを開く" aria-expanded="false">
+    <span></span><span></span>
+  </button>
+</header>
+
+<!-- mobile menu -->
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <nav>
+    <a href="#about"><span>01</span> About</a>
+    <a href="#services"><span>02</span> Services</a>
+    <a href="#training"><span>03</span> Training</a>
+    <a href="#works"><span>04</span> Works</a>
+    <a href="#company"><span>05</span> Company</a>
+    <a href="#contact" class="mm-cta">お問い合わせ →</a>
+  </nav>
+</div>
+
+<main id="top">
+
+  <!-- ===== Hero ===== -->
+  <section class="hero">
+    <div class="hero-aura" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <p class="hero-eyebrow reveal">Generative AI Creative Studio</p>
+      <h1 class="hero-title">
+        <span class="line reveal">創造の<em>速度</em>を、</span>
+        <span class="line reveal">私たちが書き換える。</span>
+      </h1>
+      <p class="hero-lead reveal">
+        週単位の制作を、数時間へ。属人化した業務を、誰もが動かせる仕組みへ。<br>
+        aicrew は、生成AIの実務活用を<b>「研修」</b>と<b>「制作」</b>の両輪で伴走するクリエイティブカンパニーです。
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#services" class="btn btn-primary">サービスを見る<span aria-hidden="true">→</span></a>
+        <a href="#contact" class="btn btn-ghost">相談してみる</a>
+      </div>
+    </div>
+    <div class="hero-meta reveal">
+      <span>EST. 2024</span>
+      <span>TOKYO, JAPAN</span>
+      <span>AI × CREATIVE</span>
+    </div>
+    <a href="#about" class="scroll-cue" aria-label="下にスクロール"><span></span>Scroll</a>
+  </section>
+
+  <!-- ===== Marquee ===== -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>AI VIDEO PRODUCTION</span><span class="sep">✳</span>
+      <span>GENERATIVE AI TRAINING</span><span class="sep">✳</span>
+      <span>BUSINESS TRANSFORMATION</span><span class="sep">✳</span>
+      <span>CREATIVE CONSULTING</span><span class="sep">✳</span>
+      <span>AI VIDEO PRODUCTION</span><span class="sep">✳</span>
+      <span>GENERATIVE AI TRAINING</span><span class="sep">✳</span>
+      <span>BUSINESS TRANSFORMATION</span><span class="sep">✳</span>
+      <span>CREATIVE CONSULTING</span><span class="sep">✳</span>
+    </div>
+  </div>
+
+  <!-- ===== About ===== -->
+  <section class="section about" id="about">
+    <div class="section-head">
+      <span class="section-index">01 — About</span>
+      <h2 class="section-title reveal">
+        <span class="jp">テクノロジーを、</span>
+        <span class="jp">人の創造力の隣に。</span>
+      </h2>
+    </div>
+    <div class="about-body">
+      <p class="about-lead reveal">
+        生成AIは、専門家だけの道具ではありません。<br>
+        正しい設計と確かな伴走があれば、現場の一人ひとりが「つくる人」になれる。
+      </p>
+      <p class="about-text reveal">
+        aicrew は、最先端の生成AIを“現場で使える形”に翻訳することを生業としています。
+        動画・営業資料・バックオフィス業務――これまで時間と専門性が壁になっていた領域を、
+        実践的な研修とハンズオンの制作支援で解きほぐし、組織の内側に「自走できる力」を残します。
+      </p>
+    </div>
+    <ul class="stats reveal">
+      <li><span class="stat-num" data-count="300" data-suffix="+">0</span><span class="stat-label">研修 累計受講者<small>AI動画制作研修</small></span></li>
+      <li><span class="stat-num" data-count="27" data-suffix="">0</span><span class="stat-label">e-learning 講座数<small>各30分以内で完結</small></span></li>
+      <li><span class="stat-num" data-count="10" data-suffix="h">0</span><span class="stat-label">最短の習得時間<small>未経験から実務へ</small></span></li>
+      <li><span class="stat-num" data-count="75" data-suffix="%">0</span><span class="stat-label">コスト圧縮の例<small>助成金活用時 ※</small></span></li>
+    </ul>
+  </section>
+
+  <!-- ===== Services ===== -->
+  <section class="section services" id="services">
+    <div class="section-head">
+      <span class="section-index">02 — Services</span>
+      <h2 class="section-title reveal">
+        <span class="jp">「学ぶ」と「つくる」を、</span>
+        <span class="jp">ひとつの流れに。</span>
+      </h2>
+    </div>
+
+    <div class="svc-grid">
+      <article class="svc-card reveal">
+        <span class="svc-no">S—01</span>
+        <h3>AI動画制作研修</h3>
+        <p>未経験でも、SNS・PR・採用動画を“社内完結”へ。生成AIで、数週間の制作を最短数時間に。完全オンラインの実践カリキュラム。</p>
+        <ul class="svc-tags"><li>e-learning</li><li>動画</li><li>内製化</li></ul>
+      </article>
+
+      <article class="svc-card reveal">
+        <span class="svc-no">S—02</span>
+        <h3>生成AI業務研修</h3>
+        <p>営業・バックオフィスの実務に直結。AI活用・業務整理・資料素材づくりからワークフロー設計まで、職種別に体系化した全5ステップ。</p>
+        <ul class="svc-tags"><li>営業編</li><li>BO編</li><li>実務直結</li></ul>
+      </article>
+
+      <article class="svc-card reveal">
+        <span class="svc-no">S—03</span>
+        <h3>AI活用コンサルティング</h3>
+        <p>「どこから手をつけるか」を一緒に設計。現状把握から導入・定着までを伴走し、組織に“自走できる仕組み”を残します。</p>
+        <ul class="svc-tags"><li>導入支援</li><li>伴走</li><li>定着</li></ul>
+      </article>
+
+      <article class="svc-card reveal">
+        <span class="svc-no">S—04</span>
+        <h3>クリエイティブ制作</h3>
+        <p>動画・ビジュアル・広報コンテンツを生成AIで高速に。研修で培ったノウハウを、実際のアウトプットづくりまで接続します。</p>
+        <ul class="svc-tags"><li>動画</li><li>広報</li><li>SNS</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== Training feature ===== -->
+  <section class="section training" id="training">
+    <div class="training-inner">
+      <div class="training-copy">
+        <span class="section-index">03 — Flagship Program</span>
+        <h2 class="training-title reveal">
+          <em>AI動画制作研修</em><br>
+          “つくれない”を、<br>10時間で終わらせる。
+        </h2>
+        <p class="reveal">
+          撮影機材も、編集の経験もいりません。生成AIを使いこなすための27の講座を、
+          完全オンラインで。最短10時間で、SNS・PR・採用の動画を自分の手で生み出せるようになります。
+          累計300名以上が受講した、aicrew の代表プログラムです。
+        </p>
+        <ul class="training-list reveal">
+          <li><span>01</span>知識・基本操作 — AIの全体像と最初の一歩</li>
+          <li><span>02</span>デザイン — 伝わるビジュアルの設計</li>
+          <li><span>03</span>PR動画制作 — 企画から仕上げまで</li>
+          <li><span>04</span>広報・SNS — 届けるための運用設計</li>
+        </ul>
+        <a href="#contact" class="btn btn-primary reveal">研修の詳細を相談する<span aria-hidden="true">→</span></a>
+      </div>
+      <div class="training-visual reveal" aria-hidden="true">
+        <div class="tv-card tv1"><span class="tv-k">300+</span><span class="tv-l">受講者</span></div>
+        <div class="tv-card tv2"><span class="tv-k">27</span><span class="tv-l">講座</span></div>
+        <div class="tv-card tv3"><span class="tv-k">10h</span><span class="tv-l">で習得</span></div>
+        <div class="tv-glow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Works / Why ===== -->
+  <section class="section works" id="works">
+    <div class="section-head">
+      <span class="section-index">04 — Why aicrew</span>
+      <h2 class="section-title reveal">
+        <span class="jp">研修で終わらせない。</span>
+        <span class="jp">現場に、残す。</span>
+      </h2>
+    </div>
+    <div class="works-grid">
+      <div class="work-item reveal">
+        <span class="work-no">01</span>
+        <h3>実務から逆算したカリキュラム</h3>
+        <p>「学んで終わり」にしない。明日の業務でそのまま使える題材だけを、職種別に設計しています。</p>
+      </div>
+      <div class="work-item reveal">
+        <span class="work-no">02</span>
+        <h3>制作のプロが伴走</h3>
+        <p>AI動画系クリエイターをはじめ、つくる現場を知るメンバーが講師に。再現できるまで寄り添います。</p>
+      </div>
+      <div class="work-item reveal">
+        <span class="work-no">03</span>
+        <h3>内製化という資産</h3>
+        <p>外注し続ける関係ではなく、自分たちで動かせる力を組織の中に。コストも、スピードも変わります。</p>
+      </div>
+      <div class="work-item reveal">
+        <span class="work-no">04</span>
+        <h3>助成金活用のサポート</h3>
+        <p>条件に応じた助成制度の活用で、導入のハードルを大きく下げる提案も可能です。※</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Company ===== -->
+  <section class="section company" id="company">
+    <div class="section-head">
+      <span class="section-index">05 — Company</span>
+      <h2 class="section-title reveal">
+        <span class="jp">会社概要</span>
+      </h2>
+    </div>
+    <dl class="company-table reveal">
+      <div><dt>社名</dt><dd>aicrew株式会社（ai crew, inc.）</dd></div>
+      <div><dt>設立</dt><dd>2024年3月</dd></div>
+      <div><dt>代表者</dt><dd>明賀 大介</dd></div>
+      <div><dt>資本金</dt><dd>1,000万円</dd></div>
+      <div><dt>事業内容</dt><dd>生成AI研修事業／AI動画制作研修（e-learning）／AI活用コンサルティング／クリエイティブ制作</dd></div>
+      <div><dt>所在地</dt><dd>東京都<span class="todo">（住所はご確認のうえ確定してください）</span></dd></div>
+      <div><dt>お問い合わせ</dt><dd><a href="mailto:info@aicrew.jp">info@aicrew.jp</a></dd></div>
+    </dl>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section class="section contact" id="contact">
+    <div class="contact-inner">
+      <p class="section-index reveal">06 — Contact</p>
+      <h2 class="contact-title reveal">
+        AIで、<em>次の一手</em>を<br>一緒に描きませんか。
+      </h2>
+      <p class="contact-lead reveal">研修導入のご相談、制作のご依頼、まずは現状のヒアリングから。お気軽にご連絡ください。</p>
+      <div class="contact-actions reveal">
+        <a href="mailto:info@aicrew.jp" class="btn btn-primary btn-lg">info@aicrew.jp へメール<span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== Footer ===== -->
+<footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <span class="brand-name">aicrew<span class="brand-dot">.</span></span>
+      <p>生成AIで、創造の速度を変える。</p>
+    </div>
+    <nav class="footer-nav" aria-label="フッターナビゲーション">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#training">Training</a>
+      <a href="#works">Works</a>
+      <a href="#company">Company</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+  <div class="footer-bottom">
+    <span>© <span id="year"></span> aicrew, inc. All rights reserved.</span>
+    <span class="footer-note">Designed with care.</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
